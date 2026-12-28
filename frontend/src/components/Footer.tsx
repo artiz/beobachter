@@ -23,9 +23,9 @@ const Footer = () => {
                                     Author&nbsp;
                                     <a
                                         className="inline-block text-zinc-600 no-underline hover:text-zinc-100 hover:underline py-1"
-                                        href="https://artiz.github.io/"
+                                        href="https://azsw.dev/"
                                     >
-                                        artiz.github.io
+                                        azsw.dev
                                     </a>
                                 </li>
                                 <li>
