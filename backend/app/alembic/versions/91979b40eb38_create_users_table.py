@@ -10,7 +10,6 @@ from enum import unique
 from alembic import op
 import sqlalchemy as sa
 
-
 # revision identifiers, used by Alembic.
 revision = "91979b40eb38"
 down_revision = None

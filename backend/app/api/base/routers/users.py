@@ -15,7 +15,6 @@ from app.core.net.auth import get_current_active_user, get_current_active_superu
 from app.core import security
 from app.api.dependencies.common import get_log
 
-
 users_router = r = APIRouter()
 
 

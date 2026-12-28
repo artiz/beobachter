@@ -16,7 +16,6 @@ from app.api.dependencies.management import get_system_metrics_manager
 from app.api.dependencies.common import get_metrics_service, get_log
 from app.db.session import get_db
 
-
 system_router = r = APIRouter()
 
 modules_info = [

@@ -3,7 +3,6 @@ from app.main import app
 from app.core import security
 from app.api import dependencies
 
-
 METRICS = {
     "cpu_p": [[1653922800000, 1], [1653922801000, 3], [1653922802000, 5]],
     "vm_p": [[1653922800000, 11], [1653922801000, 13], [1653922802000, 10]],
